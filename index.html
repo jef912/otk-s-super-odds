@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚡ OTK Super Odds</title>
+  <link rel="icon" href="./assets/logos/otk-logo1.png" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-left">
+      <img src="./assets/logos/otk-logo1.png" alt="OTK Logo" class="logo" />
+      <span class="brand-name">OTK Super Odds</span>
+    </div>
+    <div class="header-right">
+      <div class="datetime" id="datetime">Loading time...</div>
+    </div>
+  </header>
+
+  <!-- ⚽ Hero Banner Section -->
+  <section class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 id="heroHeadline" class="hero-rotate">
+        Predict Smarter, Win Bigger, Every Day
+      </h1>
+      <p id="heroSub" class="hero-rotate">
+        Join thousands of punters who trust OTK Super Odds for reliable results.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="hero-btn vip">JOIN VIP PAGE</a>
+        <a href="#" class="hero-btn telegram">JOIN TELEGRAM CHANNEL</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TODAY’S SUPER ODDS ===== -->
+  <section class="card super-odds fade-up">
+    <h2>⚽ Today’s Super Odds</h2>
+    <div id="todayLoader" class="skeleton-loader"></div>
+    <table id="oddsTable" class="hidden">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>League</th>
+          <th>Teams</th>
+          <th>Tips</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody id="oddsBody"></tbody>
+    </table>
+    <div id="todayBetBanner" class="bet-banner"></div>
+
+    <!-- ✅ SportyBet Banner under Today -->
+    <div class="sporty-banner">
+      <a href="https://www.sportybet.com" target="_blank" class="sporty-left">BET DIRECTLY ON SPORTYBET</a>
+      <span class="divider"></span>
+      <span class="sporty-code" id="todayCode">CODE: <strong>FN4GV</strong></span>
+    </div>
+
+    <button class="pdf-btn" onclick="window.location.reload()">🔄 Refresh Odds</button>
+  </section>
+
+  <!-- ===== TOMORROW’S PREDICTIONS ===== -->
+  <section class="card collapsible fade-up">
+    <button class="collapse-toggle">📅 Tomorrow’s Predictions ⬇️</button>
+    <div class="collapse-content">
+      <div id="tomorrowLoader" class="skeleton-loader"></div>
+      <table id="tomorrowTable" class="hidden">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>League</th>
+            <th>Teams</th>
+            <th>Tips</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody id="tomorrowBody"></tbody>
+      </table>
+      <div id="tomorrowBetBanner" class="bet-banner"></div>
+
+      <!-- ✅ SportyBet Banner under Tomorrow -->
+      <div class="sporty-banner">
+        <a href="https://www.sportybet.com" target="_blank" class="sporty-left">BET DIRECTLY ON SPORTYBET</a>
+        <span class="divider"></span>
+        <span class="sporty-code" id="tomorrowCode">CODE: <strong>FN4GV</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIPSTER OF THE DAY ===== -->
+  <aside class="card tipster-advice pulse-glow fade-up">
+    <div class="badge shimmer-target">🏅Tipster of the Day🏅</div>
+    <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+    <p>
+      Reduce your bet addiction — every prediction here is based on research, data & experience.<br /><br />
+      OTKSuperOdds.com is for persons aged 18+ Only!<br />
+      <strong>BET RESPONSIBLY ⚠️</strong>
+    </p>
+  </aside>
+
+  <!-- ⚡ CINEMATIC STATS SECTION -->
+  <section class="stats-section fade-up">
+    <div class="stats-overlay"></div>
+    <div class="stats-reflection"></div>
+    <div class="stats-container">
+      <div class="stat-item">
+        <h3 id="clients">0</h3>
+        <p>SUBSCRIBED CLIENTS</p>
+      </div>
+      <div class="stat-item">
+        <h3 id="predictions">0</h3>
+        <p>PREDICTIONS</p>
+      </div>
+      <div class="stat-item">
+        <h3 id="satisfied">0</h3>
+        <p>SATISFIED CLIENTS</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Back to Top -->
+  <button id="backToTop" class="back-to-top">⬆️</button>
+
+  <!-- Toast -->
+  <div id="toast" class="toast">✅ Code Copied!</div>
+
+  <!-- ===== WHATSAPP SECTION ===== -->
+  <section class="whatsapp-section card" style="text-align:center; margin-top:1.5rem;">
+    <h3 style="color:var(--accent);">📱 Stay Connected</h3>
+    <a href="https://chat.whatsapp.com/F0OR3KOmijiCkO4TT5DiVg" 
+       target="_blank" 
+       class="bet-btn" 
+       style="background:#25D366; color:#000; font-weight:700; display:inline-flex; align-items:center; gap:8px;">
+       <img src="./assets/logos/Whatsapp-icon.png" alt="WhatsApp" width="20" height="20">
+       Join Our WhatsApp Group
+    </a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="socials">
+        <a href="#"><img src="./assets/logos/X-twitter icon.png" alt="Twitter"></a>
+        <a href="#"><img src="./assets/logos/Instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="./assets/logos/snapchat icon.png" alt="Snapchat"></a>
+      </div>
+      <div class="payments">
+        <img src="./assets/logos/MTN.png" alt="MTN">
+        <img src="./assets/logos/TelecelGH.png" alt="Telecel">
+        <img src="./assets/logos/mastercard.png" alt="Mastercard">
+        <img src="./assets/logos/visaCard.png" alt="Visa">
+        <img src="./assets/logos/bitcoin.png" alt="Bitcoin">
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>OTK Super Odds.© 2025 <a href="#"></a>Privacy Policy</p>
+      <div class="footer-links">
+        <a href="#">Terms & Conditions</a> <span>|</span> <a href="#">Powered By OTK</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Share Button -->
+  <a href="https://wa.me/?text=⚡%20Check%20out%20OTK%20Super%20Odds!%20Daily%20predictions%20and%20tips%20here%20👉%20https://chat.whatsapp.com/F0OR3KOmijiCkO4TT5DiVg"
+     class="whatsapp-float"
+     target="_blank"
+     aria-label="Share on WhatsApp">
+    <img src="./assets/logos/Whatsapp-icon.png" alt="WhatsApp" width="30" height="30">
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

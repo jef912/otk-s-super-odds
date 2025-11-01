@@ -1,0 +1,22 @@
+{
+  "matches": [
+    {
+      "league": "Premier League",
+      "teams": "Arsenal vs Chelsea",
+      "tip": "Over 2.5 Goals",
+      "odd": "1.85",
+      "result": "lose",
+      "code": "B6TCLD",
+      "link": "https://www.sportybet.com/?shareCode=B6TCLD&c=gh"
+    },
+    {
+      "league": "La Liga",
+      "teams": "Barcelona vs Sevilla",
+      "tip": "Home Win",
+      "odd": "1.70",
+      "result": "WIN",
+      "code": "EBEAZP",
+      "link": "https://www.sportybet.com/?shareCode=EBEAZP&c=gh"
+    }
+  ]
+}
